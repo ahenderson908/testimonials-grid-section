@@ -1,0 +1,115 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BASE */
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: hsl(210, 46%, 95%);
+  line-height: 1.5;
+}
+
+img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+/* GRID */
+.testimonials-grid {
+  max-width: 1100px;
+  margin: 4rem auto;
+  padding: 1rem;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.card h2 {
+  font-size: 0.85rem;
+}
+
+.verified {
+  font-size: 0.7rem;
+  opacity: 0.6;
+}
+
+.card h3 {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.quote {
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+
+/* COLOR VARIANTS */
+.card--daniel {
+  background: hsl(263, 55%, 52%);
+  color: white;
+  grid-column: span 2;
+}
+
+.card--jonathan {
+  background: hsl(217, 19%, 35%);
+  color: white;
+}
+
+.card--jeanette {
+  background: white;
+  color: hsl(217, 19%, 35%);
+}
+
+.card--patrick {
+  background: hsl(219, 29%, 14%);
+  color: white;
+  grid-column: span 2;
+}
+
+.card--kira {
+  background: white;
+  color: hsl(217, 19%, 35%);
+}
+
+/* FOOTER */
+.attribution {
+  font-size: 11px;
+  text-align: center;
+  margin: 3rem 0;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card--daniel,
+  .card--patrick {
+    grid-column: span 1;
+  }
+}
